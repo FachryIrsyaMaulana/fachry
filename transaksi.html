@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Pemesanan Helm</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        .navbar {
+            background-color: #003366;
+            padding: 15px;
+            color: white;
+            text-align: center;
+        }
+
+        .navbar h1 {
+            margin: 0;
+        }
+
+        .nav-links {
+            background-color: #FFCC00;
+            padding: 10px;
+            text-align: left;
+        }
+
+        .nav-links a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: #003366;
+            font-weight: bold;
+        }
+
+        .info-banner {
+            background-color: #e0f7fa;
+            color: #006064;
+            text-align: center;
+            padding: 10px;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 20px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #ccc;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="number"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        input[type="submit"] {
+            background-color: #003366;
+            color: white;
+            padding: 12px 20px;
+            margin-top: 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #005599;
+        }
+
+        .footer {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+
+    <script>
+        function validasiForm(event) {
+            event.preventDefault();
+            let nama = document.forms["formPemesanan"]["nama"].value;
+            let alamat = document.forms["formPemesanan"]["alamat"].value;
+            let telepon = document.forms["formPemesanan"]["telepon"].value;
+            let jumlah = document.forms["formPemesanan"]["jumlah"].value;
+
+            if (nama === "" || alamat === "" || telepon === "" || jumlah === "") {
+                alert("Mohon isi semua data sebelum mengirim pesanan.");
+                return false;
+            }
+
+            alert("Pesanan berhasil dikirim!\nTerima kasih, " + nama + "!");
+            document.forms["formPemesanan"].reset();
+        }
+    </script>
+</head>
+<body>
+
+    <div class="navbar">
+        <h1>Form Pemesanan Helm Jaya</h1>
+    </div>
+
+    <div class="nav-links">
+        <a href="index.html">Beranda</a> |
+        <a href="transaksi.html">Pesan Sekarang</a> |
+        <a href="tentang.html">Tentang Kami</a>
+    </div>
+
+    <div class="info-banner">
+        Isi data lengkap untuk memesan helm pilihan Anda!
+    </div>
+
+    <div class="container">
+        <h2>Form Pemesanan</h2>
+        <form name="formPemesanan" onsubmit="validasiForm(event)">
+            <label>Nama Lengkap:</label>
+            <input type="text" name="nama">
+
+            <label>Alamat Pengiriman:</label>
+            <textarea name="alamat" rows="4"></textarea>
+
+            <label>No HP / WA:</label>
+            <input type="text" name="telepon">
+
+            <label>Pilih Jenis Helm:</label>
+            <select name="produk">
+                <option value="fullface">Helm Full Face</option>
+                <option value="halfface">Helm Half Face</option>
+            </select>
+
+            <label>Jumlah:</label>
+            <input type="number" name="jumlah" min="1">
+
+            <input type="submit" value="Kirim Pesanan">
+        </form>
+    </div>
+
+    <div class="footer">
+        Toko Helm Jaya &copy; 2025
+    </div>
+
+</body>
+</html>

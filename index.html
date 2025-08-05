@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Toko Helm Jaya</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        nav {
+            background-color: #FFCC00;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            margin: 0 10px;
+            color: black;
+            font-weight: bold;
+        }
+
+        .container {
+            display: flex;
+            padding: 20px;
+        }
+
+        .sidebar-left,
+        .sidebar-right {
+            background-color: #003366;
+            color: white;
+            padding: 20px;
+            width: 20%;
+        }
+
+        .main-content {
+            flex: 1;
+            padding: 20px;
+            background-color: white;
+        }
+
+        .product {
+            margin-bottom: 20px;
+        }
+
+        .product img {
+            display: block;
+            margin-bottom: 10px;
+            max-width: 100%;
+        }
+
+        footer {
+            background-color: #FFCC00;
+            text-align: center;
+            padding: 10px;
+            font-weight: bold;
+            color: white;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        h2, h3 {
+            margin-top: 0;
+        }
+    </style>
+
+    <script>
+        window.onload = function() {
+            alert("Selamat datang di Toko Helm Jaya!");
+        };
+    </script>
+</head>
+<body>
+
+    <header>
+        <h1>Toko Helm Jaya</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Beranda</a> |
+        <a href="transaksi.html">Pesan Sekarang</a> |
+        <a href="tentang.html">Tentang Kami</a>
+    </nav>
+
+    <div class="container">
+        <div class="sidebar-left">
+            <h3>Promo</h3>
+            <ul>
+                <li>Diskon 25% untuk Helm Full Face</li>
+                <li>Beli 2 Gratis Visor</li>
+            </ul>
+        </div>
+
+        <div class="main-content">
+            <h2>Selamat Datang!</h2>
+            <p>Kami menjual helm berkualitas tinggi, bersertifikat SNI, dan bergaransi.</p>
+            <ul>
+                <li>Helm Half Face</li>
+                <li>Helm Full Face</li>
+            </ul>
+
+            <div class="product">
+                <img src="helmfullface.jpg" alt="Helm Full Face">
+                <p>Harga: Rp. 400.000</p>
+            </div>
+
+            <div class="product">
+                <img src="helmhalface.jpg" alt="Helm Half Face">
+                <p>Harga: Rp. 800.000</p>
+            </div>
+
+            <p><a href="transaksi.html">Pesan Sekarang</a></p>
+        </div>
+
+        <div class="sidebar-right">
+            <h3>Kontak</h3>
+            <p>
+                WA: 083878713222<br>
+                Email: tokohelmjaya@gmail.com<br>
+                Instagram: @TokoHelmJaya<br>
+                Facebook: TokoHelmJaya
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        Toko Helm Jaya &copy; 2025
+    </footer>
+
+</body>
+</html>
